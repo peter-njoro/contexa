@@ -1,10 +1,10 @@
 # Contexa
 
-Contexa is a local-first context engine for AI agents. It runs as a background daemon and gives agents — and the automation and developer tools around them — a durable, versioned place to store and share structured JSON state across machines, with no cloud dependency, no central server, and no web UI.
+Contexa is a local-first context engine for AI agents. It runs as a background daemon and gives agents — and the automation and developer tools around them — a durable, versioned place to store
 
-**Agents are the primary consumer.** The interface that matters is the local HTTP API (and the typed Python SDK over it): an agent reads and writes contexts at `127.0.0.1:7474` as its persistence and sync layer. The `contexa` CLI exists for the human in the loop — initial setup, inspection, and debugging — not as the main way the system is driven.
+**Agents are the primary consumer.** The interface that matters is the local HTTP API (and the typed Python SDK over it): an agent reads and writes contexts at `127.0.0.1:7474` as its persistence a
 
-Licensed under the [Apache License 2.0](./LICENSE).
+Licensed under the [MIT License](./LICENSE).
 
 ---
 
