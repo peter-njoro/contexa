@@ -16,4 +16,4 @@ To set up the development environment:
    source .venv/bin/activate.fish  # or activate (for bash/zsh)
    ```
 
-Licensed under the Apache License 2.0.
+Licensed under the [MIT License](../LICENSE).
